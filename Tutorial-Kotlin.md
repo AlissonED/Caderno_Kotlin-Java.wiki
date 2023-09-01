@@ -11,7 +11,7 @@ Para esse tutorial vamos usar o Replit para rodar o código
 
 
 
-## Tutorial criar variável
+## Tutorial - criar variável
 
 - Para criar a uma variável podem ser usados uma dessas linhas de código 
 
