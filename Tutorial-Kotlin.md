@@ -9,4 +9,14 @@ Para esse tutorial vamos usar o Replit para rodar o código
 - Esse código usa o println para exibir no console o texto Olá mundo
 
 
+
+
 ## Tutorial criar variável
+
+- Para criar a uma variável podem ser usados uma dessas linhas de código 
+
+         val variávelNome = value
+
+         var variávelNome = value
+
+- Ambos os códigos criam a varávelNome e atribuem o value a eles. Mas com uma diferença  as variáveis ​​declaradas com a var palavra-chave podem ser alteradas/modificadas , enquanto as val variáveis ​​não .
