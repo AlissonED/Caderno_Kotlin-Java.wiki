@@ -1,4 +1,4 @@
-Tutorial Hello World Kotlin
+## Tutorial Hello World Kotlin
 
 Para esse tutorial vamos usar o Replit para rodar o código
 
@@ -6,7 +6,7 @@ Para esse tutorial vamos usar o Replit para rodar o código
 
          fun main() {println("Olá mundo")}
 
-- Esse código usa o printl para exibir no console o texto Olá mundo
+- Esse código usa o println para exibir no console o texto Olá mundo
 
 
-
+## Tutorial criar variável
