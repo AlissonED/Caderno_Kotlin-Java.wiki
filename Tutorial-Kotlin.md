@@ -19,4 +19,4 @@ Para esse tutorial vamos usar o Replit para rodar o código
 
          var variávelNome = value
 
-- Ambos os códigos criam a varávelNome e atribuem o value a eles. Mas com uma diferença  as variáveis ​​declaradas com a var palavra-chave podem ser alteradas/modificadas , enquanto as val variáveis ​​não .
+- Ambos os códigos criam a variávelNome e atribuem o value a eles. Mas com uma diferença  as variáveis ​​declaradas com a var palavra-chave podem ser alteradas/modificadas , enquanto as val variáveis ​​não .
