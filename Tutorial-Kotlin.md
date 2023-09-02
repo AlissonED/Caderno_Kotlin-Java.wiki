@@ -8,6 +8,8 @@ Para esse tutorial vamos usar o Replit para rodar o código
 
 - Esse código usa o println para exibir no console o texto Olá mundo, que fica da seguinte forma no Replit : 
 
+
+
     ![kotlin1](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/e5c3d528-3cbb-4b5d-8220-f261ded7699e)
 
 
