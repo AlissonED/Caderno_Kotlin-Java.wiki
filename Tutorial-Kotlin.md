@@ -6,7 +6,7 @@ Para esse tutorial vamos usar o Replit para rodar o código
 
          fun main() {println("Olá mundo")}
 
-- Esse código usa o println para exibir no console o texto Olá mundo, que fica da seguinte forma no Replit : 
+- Esse código usa o println para exibir no console o texto "Olá mundo", que fica da seguinte forma no Replit : 
 
 
 
