@@ -30,7 +30,8 @@
 
 3. Depois de compilado o arquivo volte ao Dr.Java e aperte F2 para rodar o programa se tudo estiver correto a saída no seu console será essa : 
 
-![java](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/144bba77-a711-46da-aabb-45fd70c42768)
+![java](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/91a3ed76-c005-4e40-af73-e83c7e3fd864)
+
 
  
  
