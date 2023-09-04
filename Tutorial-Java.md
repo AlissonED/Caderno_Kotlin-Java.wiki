@@ -22,4 +22,13 @@
 
 * O public static void main(String[] args) é o método principal do programa. Em Java, todos os programas devem ter um método main como ponto de entrada. Este método é onde a execução do programa começa. Ele é declarado como "public" para que possa ser acessado de fora da classe, "static" para que possa ser chamado sem criar uma instância da classe, e "void" porque não retorna nenhum valor. Os parâmetros entre parênteses (String[] args) permitem que você passe argumentos de linha de comando para o programa, mas neste caso, não estamos usando esses argumentos.
 
+### Execução do arquivo
+
+1. Depois de todos os passos até o momento concluídos é preciso compilar o arquivo para depois executa-lo e para compilar ele é preciso abrir o PowerSheel e acessar a página em que se encontra o arquivo .java. Lembrando que o comando ls no PowerSheel lista as pastas e o comando cd seguido do nome da pasta abre ela.
+
+2. Após ter acessado a pasta em que se encontra o arquivo digite o código "javac Main.java"
+
+3. Depois de compilado o arquivo volte ao Dr.Java e aperte F2 para rodar o programa se tudo estiver correto a saída será essa : 
+
+![java](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/144bba77-a711-46da-aabb-45fd70c42768)
 
