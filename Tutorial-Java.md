@@ -1,4 +1,4 @@
-## Hello world com java
+## Olá mundo com java
 
 ### Preparação para o desenvolvimento do arquivo .java
 
@@ -14,7 +14,7 @@
  
                  public class Main {
                      public static void main(String[] args) {
-                     System.out.println("Hello World");
+                     System.out.println("Olá mundo");
                    }
                  }
 
@@ -73,3 +73,7 @@
          }
 
 - Nesse código ao invés de enviar o código direto para o console nos atribuímos o texto para a variável texto que é do tipo String e depois exibimos a variável no console
+
+- Usando esse código conseguimos a seguinte saída no console
+
+![java](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/fe168f95-97f1-4ae1-a163-0c8a13896be3)
