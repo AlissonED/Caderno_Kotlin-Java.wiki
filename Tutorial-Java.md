@@ -28,7 +28,12 @@
 
 2. Após ter acessado a pasta em que se encontra o arquivo digite o código "javac Main.java"
 
-3. Depois de compilado o arquivo volte ao Dr.Java e aperte F2 para rodar o programa se tudo estiver correto a saída será essa : 
+3. Depois de compilado o arquivo volte ao Dr.Java e aperte F2 para rodar o programa se tudo estiver correto a saída no seu console será essa : 
 
 ![java](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/144bba77-a711-46da-aabb-45fd70c42768)
 
+
+
+
+
+## Variáveis Java
