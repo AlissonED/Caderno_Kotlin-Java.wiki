@@ -8,6 +8,14 @@
 
 ![java](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/271927a7-f533-46a5-a22f-76c26e3f3cd3)
 
-- Cr
+- Criação do arquivo
+
+1. Abrindo o Dr.Java é necessário criar um arquivo e salvá-lo com o mesmo nome da classe principal seguido do .Java, depois de criado o arquivo adicione o seguinte código 
+ 
+                   public class Main {
+  public static void main(String[] args) {
+    System.out.println("Hello World");
+  }
+}
 
 
