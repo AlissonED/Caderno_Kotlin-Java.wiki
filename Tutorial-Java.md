@@ -18,4 +18,8 @@
                    }
                  }
 
+* Nesse código o public class Main define uma classe chamada "Main".  A palavra-chave "public" indica que a classe é acessível a partir de qualquer lugar.
+
+* O public static void main(String[] args) é o método principal do programa. Em Java, todos os programas devem ter um método main como ponto de entrada. Este método é onde a execução do programa começa. Ele é declarado como "public" para que possa ser acessado de fora da classe, "static" para que possa ser chamado sem criar uma instância da classe, e "void" porque não retorna nenhum valor. Os parâmetros entre parênteses (String[] args) permitem que você passe argumentos de linha de comando para o programa, mas neste caso, não estamos usando esses argumentos.
+
 
