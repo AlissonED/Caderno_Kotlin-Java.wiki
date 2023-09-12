@@ -48,7 +48,7 @@ Para esse tutorial vamos usar o Replit para rodar o código
 
 Esse código cria a variável do resultado e atribui a ela a soma dos dois números, para depois exibi-la.
 
-- Se tudo der certo a saida sera a seguinte
+- Se tudo der certo a saída será a seguinte:
 
-![Kotlin](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/9d84ba7a-1bb1-4e2f-850f-58f104627344)
+              ![Kotlin](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/9d84ba7a-1bb1-4e2f-850f-58f104627344)
 
