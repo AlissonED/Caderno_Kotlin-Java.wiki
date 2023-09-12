@@ -24,3 +24,14 @@ Para esse tutorial vamos usar o Replit para rodar o código
          var variávelNome = value
 
 - Ambos os códigos criam a variávelNome e atribuem o value a eles. Mas com uma diferença, as variáveis ​​declaradas com a var palavra-chave podem ser alteradas/modificadas , enquanto as val variáveis ​​não .
+
+
+
+
+## Tutorial Calculadora - soma
+
+- Inicialmente precisamos criar as variáveis e pedir que o usuário as preencha, para isso vamos usar o seguinte código
+
+                          print("Digite o valor de numero1: ")
+                          var numero1 = readLine()?.toIntOrNull() ?: 0
+                          println(numero1)
