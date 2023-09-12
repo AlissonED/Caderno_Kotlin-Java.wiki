@@ -35,3 +35,20 @@ Para esse tutorial vamos usar o Replit para rodar o código
                           print("Digite o valor de numero1: ")
                           var numero1 = readLine()?.toIntOrNull() ?: 0
                           println(numero1)
+
+  Esse código cria a variável numero 1 e pega a entrada do usuário. Para pegar o segundo numero basta repetir o código com outra variavel.
+
+- Depois para fazer as contas vamos utilizar o seguinte código
+
+                  var resultado: Int
+                  resultado = numero1 + numero2
+                  println(resultado)
+  
+                 println("A soma do n1 + n2 é: $resultado")
+
+Esse código cria a variável do resultado e atribui a ela a soma dos dois números, para depois exibi-la.
+
+- Se tudo der certo a saida sera a seguinte
+
+![Kotlin](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/9d84ba7a-1bb1-4e2f-850f-58f104627344)
+
