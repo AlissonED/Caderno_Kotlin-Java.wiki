@@ -53,7 +53,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
    ![Kotlin](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/9d84ba7a-1bb1-4e2f-850f-58f104627344)
 
 
-##Tutorial - When
+## Tutorial - When
 
 - O código a seguir é um exemplo do uso do when com kotlin
 
@@ -72,3 +72,5 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
          }
          println("Hoje é " + result)
  
+
+- O código acima pede ao usuário para que insira um dia da semana de um 1 a 7 e depois baseado nisso o código passa por escrito o dia da semana correspondente ao número informado.
