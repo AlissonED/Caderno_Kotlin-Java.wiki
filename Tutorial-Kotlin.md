@@ -52,3 +52,23 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
    ![Kotlin](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/9d84ba7a-1bb1-4e2f-850f-58f104627344)
 
+
+##Tutorial - When
+
+- O código a seguir é um exemplo do uso do when com kotlin
+
+
+         print("Digite o número correspondente ao dia de hoje: ");
+         var dia = readLine()?.toIntOrNull() ?: 0;
+         val result = when (dia) {
+           1 -> "Domingo"
+           2 -> "Segunda"
+           3 -> "Terça"
+           4 -> "Quarta"
+           5 -> "Quinta"
+           6 -> "Sexta"
+           7 -> "Sábado"
+          else -> "Dia inválido."
+         }
+         println("Hoje é " + result)
+ 
