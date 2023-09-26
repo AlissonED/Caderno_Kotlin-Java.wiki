@@ -78,3 +78,11 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 - A saída de código ficara de jeito 
 
 ![Kotlin](https://github.com/AlissonED/Caderno_Kotlin-Java/assets/108416106/b5d06573-0fc7-46da-abbe-3c42a58e895f)
+
+
+## Tutorial - Funções
+
+
+1. Função sem retorno
+
+- A seguir temos um exemplo de função que não possui retorno
