@@ -85,4 +85,14 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
 1. Função sem retorno
 
-- A seguir temos um exemplo de função que não possui retorno
+- A seguir temos um exemplo de função que não possui retorno.
+                       
+                     fun olaMundo(){
+                     println("olá");
+                     }
+
+- Essa função pode ser chamada na função main com o seguinte código.
+
+                     fun main(){
+                     olaMundo();
+                     }
