@@ -88,11 +88,70 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 - A seguir temos um exemplo de função que não possui retorno.
                        
                      fun olaMundo(){
-                     println("olá");
+                        println("olá");
                      }
 
 - Essa função pode ser chamada na função main com o seguinte código.
 
                      fun main(){
-                     olaMundo();
+                        olaMundo();
                      }
+
+- O println da função retorna um simples "Olá".
+
+
+
+
+2. Função com parametros em string
+
+- A seguir temos um exemplo de função que recebe um parâmetro de tipo string.
+                       
+                     fun parametros(nome: String){
+                        println(nome + " Doe");
+                     }
+
+- Essa função pode ser chamada na função main com o seguinte código.
+
+                     fun main(){
+                          parametros("nome 1");
+                     }
+
+- O println da função retorna a string enviada, que no caso foi o "nome 1" e concatena com o texto na função que é o " Doe". Para depois dar a saída "nome 1 Doe".
+
+
+
+3. Função com parametros em string e int.
+
+- A seguir temos um exemplo de função que recebe um parâmetro de tipo string e um do tipo int.
+                       
+                    fun nomeIdade(nome: String, idade: Int) {
+                      println(nome + " tem " + idade + " anos")
+                    }
+
+- Essa função pode ser chamada na função main com o seguinte código.
+
+                     fun main(){
+                         nomeIdade("nome 4", 20);
+                     }
+
+- O println da função retorna a string do nome enviada juntamente a idade em número, que no caso a string foi o "nome ", o int "20" e concatena com o texto na função que é o . Para depois dar a saída "nome 4 tem 20 anos".
+
+
+
+
+
+4. Função com parametros em int.
+
+- A seguir temos um exemplo de função que recebe dois perametros do tipo int.
+                       
+                      fun soma(num1: Int, num2: Int){
+                        println(num1 + num2);
+                      }
+
+- Essa função pode ser chamada na função main com o seguinte código.
+
+                     fun main(){
+                        soma(20,25);
+                     }
+
+- O println da função retorna a soma dos valores em inteiro que são 20 e 25. Para depois dar a saída "45".
