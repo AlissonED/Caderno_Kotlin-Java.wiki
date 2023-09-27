@@ -172,7 +172,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
 - Portanto, se você chamar funcaoRetorno(10), ela retornará 15, porque 10 + 5 é igual a 15. Essa função basicamente adiciona 5 ao valor de entrada x e retorna o resultado como um valor Int.
 
-## # 6. Função com retorno em double
+## 6. Função com retorno em double
 
 - A seguir temos um exemplo de função que recebe dois parâmetros do tipo double, divide eles e retorna o resultado.
 
