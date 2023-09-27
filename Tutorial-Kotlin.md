@@ -83,7 +83,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 ## Tutorial - Funções
 
 
-1. Função sem retorno
+### 1. Função sem retorno
 
 - A seguir temos um exemplo de função que não possui retorno.
                        
@@ -102,7 +102,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
 
 
-2. Função com parametros em string
+### 2. Função com parametros em string
 
 - A seguir temos um exemplo de função que recebe um parâmetro de tipo string.
                        
@@ -120,7 +120,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
 
 
-3. Função com parametros em string e int.
+### 3. Função com parametros em string e int.
 
 - A seguir temos um exemplo de função que recebe um parâmetro de tipo string e um do tipo int.
                        
@@ -140,7 +140,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
 
 
-4. Função com parametros em int.
+### 4. Função com parametros em int.
 
 - A seguir temos um exemplo de função que recebe dois perametros do tipo int.
                        
@@ -157,7 +157,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 - O println da função retorna a soma dos valores em inteiro que são 20 e 25. Para depois dar a saída "45".
 
 
-5. Função com retorno em int
+### 5. Função com retorno em int
 
 - A seguir temos um exemplo de função que recebe um parâmetro do tipo int e um retorno também em int.
 
@@ -172,7 +172,7 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
 - Portanto, se você chamar funcaoRetorno(10), ela retornará 15, porque 10 + 5 é igual a 15. Essa função basicamente adiciona 5 ao valor de entrada x e retorna o resultado como um valor Int.
 
-## 6. Função com retorno em double
+### 6. Função com retorno em double
 
 - A seguir temos um exemplo de função que recebe dois parâmetros do tipo double, divide eles e retorna o resultado.
 
