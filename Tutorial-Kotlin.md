@@ -156,8 +156,10 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 
 - O println da função retorna a soma dos valores em inteiro que são 20 e 25. Para depois dar a saída "45".
 
-5. Função com retorno
-- A seguir temos um exemplo de função que recebe um parametro do tipo int e.
+
+5. Função com retorno em int
+
+- A seguir temos um exemplo de função que recebe um parâmetro do tipo int e um retorno também em int.
 
                     fun funcaoRetorno(x: Int): Int {
                        return (x + 5)
@@ -169,3 +171,21 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
 - return (x + 5): Esta linha dentro da função calcula a soma de x com 5 e retorna o resultado como um valor do tipo Int.
 
 - Portanto, se você chamar funcaoRetorno(10), ela retornará 15, porque 10 + 5 é igual a 15. Essa função basicamente adiciona 5 ao valor de entrada x e retorna o resultado como um valor Int.
+
+6. Função com retorno em double
+
+- A seguir temos um exemplo de função que recebe dois parâmetros do tipo double, divide eles e retorna o resultado.
+
+                fun divide(x: Double, y: Double): Double {
+                     return (x / y)
+                }
+
+- Neste código, temos uma função chamada divide que aceita dois parâmetros, x e y, ambos do tipo Double. O propósito dessa função é calcular a divisão desses dois números e retornar o resultado como um valor do tipo Double.
+
+- Aqui está a explicação passo a passo:
+
+- fun divide(x: Double, y: Double): Isso define a função divide. A palavra-chave fun indica que estamos declarando uma função. Ela recebe dois parâmetros, x e y, ambos do tipo Double.
+
+- return (x / y): Dentro do corpo da função, temos essa linha de código. Ela calcula a divisão dos valores de x por y usando o operador / e, em seguida, retorna o resultado como um valor do tipo Double.
+
+- Portanto, quando chamamos essa função com, por exemplo, divide(10.0, 2.0), ela calculará 10.0 / 2.0, que é igual a 5.0. O resultado é então retornado como um valor Double.
