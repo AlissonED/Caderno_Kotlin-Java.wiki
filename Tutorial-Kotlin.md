@@ -164,8 +164,8 @@ Esse código cria a variável do resultado e atribui a ela a soma dos dois núme
                     }
 - Aqui temos uma função chamada funcaoRetorno que recebe um parâmetro x do tipo Int e retorna um valor do tipo Int. A função faz o seguinte:
 
-fun funcaoRetorno(x: Int): Declaração da função funcaoRetorno que recebe um parâmetro x do tipo Int.
+- fun funcaoRetorno(x: Int): Declaração da função funcaoRetorno que recebe um parâmetro x do tipo Int.
 
-return (x + 5): Esta linha dentro da função calcula a soma de x com 5 e retorna o resultado como um valor do tipo Int.
+- return (x + 5): Esta linha dentro da função calcula a soma de x com 5 e retorna o resultado como um valor do tipo Int.
 
-Portanto, se você chamar funcaoRetorno(10), ela retornará 15, porque 10 + 5 é igual a 15. Essa função basicamente adiciona 5 ao valor de entrada x e retorna o resultado como um valor Int.
+- Portanto, se você chamar funcaoRetorno(10), ela retornará 15, porque 10 + 5 é igual a 15. Essa função basicamente adiciona 5 ao valor de entrada x e retorna o resultado como um valor Int.
